@@ -2,11 +2,11 @@
 
 ## Description
 
-The official marketing website for **Shri Vyankatesha Ayurved Pratishthan**, an Ayurvedic clinic led by **Dr. Rachnil Kamavisdar**. The site presents the clinic's practice, treatments, clinical achievements, and patient testimonials, and gives prospective patients a way to learn about the clinic and get in touch.
+The official marketing website for **Shri Vyankatesha Ayurved Pratishthan**, an Ayurvedic clinic. The site presents the clinic's practice, treatments, clinical achievements, and patient testimonials, and gives prospective patients a way to learn about the clinic and get in touch.
 
 ## Purpose
 
-- Establish a professional online presence for the clinic and its founding physician.
+- Establish a professional online presence for the clinic.
 - Communicate the clinic's blend of traditional Ayurvedic (Vedic) knowledge with modern clinical practice.
 - Showcase treatments, clinical excellence, awards/recognition, and patient reviews to build trust with prospective patients.
 - Provide clear pathways for visitors to learn more (About, Services, Clinical Excellence, Blog) and make contact (Contact/location page).
@@ -14,7 +14,7 @@ The official marketing website for **Shri Vyankatesha Ayurved Pratishthan**, an 
 ## Pages
 
 - **Home** — hero, highlights, and patient testimonials.
-- **About** — the clinic's story and Dr. Rachnil Kamavisdar's background.
+- **About** — the clinic's story and background.
 - **Services** — Ayurvedic treatments offered.
 - **Clinical Excellence** — achievements, awards, and clinical outcomes.
 - **Blog** — articles and insights on Ayurveda.

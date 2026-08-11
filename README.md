@@ -1,5 +1,10 @@
 # Ayurvedic Wellness Clinic — Clinic Website
 
+## Problem Statement
+
+Small and specialist clinics may have valuable expertise but lack a clear, trustworthy digital presence where prospective patients can understand services, practitioners, location, and contact options. Information shared only through offline material or messaging is difficult to discover and keep consistent. This project provides a structured clinic website template that organizes that information without making diagnostic or treatment decisions.
+
+
 ## Description
 
 A marketing website template for an Ayurvedic clinic. The site presents the clinic's practice, treatments, clinical achievements, and patient testimonials, and gives prospective patients a way to learn about the clinic and get in touch.

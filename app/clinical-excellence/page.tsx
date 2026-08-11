@@ -43,8 +43,8 @@ export default function ClinicalExcellencePage() {
             </div>
             <div className="aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden relative z-10">
               <Image
-                src="/doctor-rachnil.jpg"
-                alt="Dr. Rachnil Kamavisdar"
+                src="/clinic-interior.png"
+                alt="Ayurvedic clinic space"
                 fill
                 className="object-cover"
                 priority
@@ -57,7 +57,7 @@ export default function ClinicalExcellencePage() {
               The Intersection of <br />Ancient Wisdom &amp; <span className="italic text-secondary">Clinical Rigor.</span>
             </h1>
             <p className="text-lg text-on-surface-variant max-w-xl leading-relaxed mb-10">
-              Led by Dr. Rachnil Kamavisdar, whose specialized clinical research in Ayurveda has transformed lives across India. Our approach treats the root cause through evidence-based Panchakarma and specialized herbal compounds, especially in children&apos;s health and developmental disorders.
+              Led by a team whose specialized clinical research in Ayurveda has transformed lives across India. Our approach treats the root cause through evidence-based Panchakarma and specialized herbal compounds, especially in children&apos;s health and developmental disorders.
             </p>
             <div className="grid grid-cols-2 gap-8 border-t border-outline-variant/20 pt-10">
               <div>
@@ -219,7 +219,7 @@ export default function ClinicalExcellencePage() {
       <section className="py-24 px-8 text-center max-w-4xl mx-auto">
         <span className="material-symbols-outlined text-secondary text-6xl mb-8" style={{ fontVariationSettings: "'FILL' 1" }}>medical_information</span>
         <h2 className="font-headline text-4xl text-primary mb-6">Partnering in Your Path to Health.</h2>
-        <p className="text-on-surface-variant text-lg leading-relaxed mb-10">Our clinical results are the foundation of our reputation. We invite you to schedule a consultation with Dr. Rachnil Kamavisdar to discuss data-driven Ayurvedic pathways for your unique health needs.</p>
+        <p className="text-on-surface-variant text-lg leading-relaxed mb-10">Our clinical results are the foundation of our reputation. We invite you to schedule a consultation with our team to discuss data-driven Ayurvedic pathways for your unique health needs.</p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link href="/contact" className="bg-primary text-white px-10 py-4 rounded-lg font-bold shadow-xl hover:translate-y-[-2px] transition-all">Start Consultation</Link>
           <a className="border-2 border-primary/20 text-primary px-10 py-4 rounded-lg font-bold hover:bg-surface-container-low transition-all" href="#">Download Research Papers</a>

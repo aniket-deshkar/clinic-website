@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 export const metadata = {
-  title: "About Us | Shri Vyankatesha Ayurved Pratishthan",
+  title: "About Us | Ayurvedic Wellness Clinic",
   description: "Discover our sacred lineage, heritage roots, and modern clinical sanctuary.",
 };
 
@@ -18,14 +18,14 @@ export default function AboutPage() {
               <span className="italic text-secondary">modern precision.</span>
             </h1>
             <p className="text-lg text-on-surface-variant max-w-xl leading-relaxed">
-              Shri Vyankatesha Ayurved Pratishthan is more than a clinic; it is a sanctuary where the profound traditions of Ayurveda meet the rigors of modern clinical science. Founded on generations of healing, we curate wellness for the contemporary soul.
+              Ayurvedic Wellness Clinic is more than a clinic; it is a sanctuary where the profound traditions of Ayurveda meet the rigors of modern clinical science. Founded on generations of healing, we curate wellness for the contemporary soul.
             </p>
           </div>
           <div className="lg:col-span-5 relative">
             <div className="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
               <Image
-                src="/doctor-rachnil.jpg"
-                alt="Dr. Rachnil Kamavisdar"
+                src="/clinic-interior.png"
+                alt="Ayurvedic clinic space"
                 fill
                 className="object-cover"
                 priority
@@ -51,7 +51,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:w-2/3 space-y-8 text-on-surface-variant leading-relaxed text-lg">
               <p>
-                The story of Shri Vyankatesha Ayurved Pratishthan began with Dr. Rachnil Kamavisdar&apos;s vision to bridge the gap between traditional Ayurvedic wisdom and modern clinical needs. Located in Manish Nagar, Nagpur, the clinic has become a trusted sanctuary where patients receive personalized care rooted in authentic Ayurvedic principles.
+                The story of Ayurvedic Wellness Clinic began with a vision to bridge the gap between traditional Ayurvedic wisdom and modern clinical needs. Located in Nagpur, the clinic has become a trusted sanctuary where patients receive personalized care rooted in authentic Ayurvedic principles.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8">
                 <div className="bg-surface p-8 rounded-lg shadow-sm">
@@ -101,39 +101,33 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div>
-              <h2 className="font-headline text-4xl text-surface mb-4">Follow Dr. Rachnil&apos;s Journey</h2>
+              <h2 className="font-headline text-4xl text-surface mb-4">Follow Our Journey</h2>
               <p className="text-on-primary-container text-lg">Daily Ayurvedic insights, patient stories, and wellness tips on Instagram.</p>
             </div>
             <div className="flex gap-4">
-              <a href="https://www.instagram.com/vd.rachnil/" target="_blank" rel="noopener noreferrer" className="text-surface hover:text-secondary-fixed transition-colors flex items-center gap-2">
+              <a href="#" className="text-surface hover:text-secondary-fixed transition-colors flex items-center gap-2">
                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-                <span className="font-label font-bold text-sm uppercase tracking-wider">@vd.rachnil</span>
+                <span className="font-label font-bold text-sm uppercase tracking-wider">@yourclinic</span>
               </a>
             </div>
           </div>
 
-          {/* Instagram Embeds Grid */}
+          {/* Instagram Highlights Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Instagram Post Embed 1 */}
-            <div className="bg-white/10 backdrop-blur-xl rounded-xl overflow-hidden border border-white/20 group hover:bg-white/15 transition-all">
-              <div className="p-4">
-                <iframe
-                  src="https://www.instagram.com/vd.rachnil/embed"
-                  className="w-full rounded-lg border-0"
-                  style={{ minHeight: '480px' }}
-                  loading="lazy"
-                  title="Dr. Rachnil Instagram"
-                  allowTransparency
-                />
+            {/* Social Feed Placeholder */}
+            <div className="bg-white/10 backdrop-blur-xl rounded-xl overflow-hidden border border-white/20 group hover:bg-white/15 transition-all flex items-center justify-center min-h-[480px]">
+              <div className="text-center text-white/60 p-8">
+                <span className="material-symbols-outlined text-6xl mb-4 block">photo_camera</span>
+                <p className="font-label text-sm uppercase tracking-widest">Social Feed Placeholder</p>
               </div>
             </div>
 
             {/* Instagram Profile CTA */}
-            <a href="https://www.instagram.com/vd.rachnil/" target="_blank" rel="noopener noreferrer" className="bg-gradient-to-br from-[#833AB4] via-[#FD1D1D] to-[#F77737] rounded-xl p-8 flex flex-col justify-between group hover:scale-[1.02] transition-transform border border-white/20">
+            <a href="#" className="bg-gradient-to-br from-[#833AB4] via-[#FD1D1D] to-[#F77737] rounded-xl p-8 flex flex-col justify-between group hover:scale-[1.02] transition-transform border border-white/20">
               <div>
                 <svg className="w-12 h-12 text-white mb-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-                <h3 className="font-headline text-3xl text-white mb-3">@vd.rachnil</h3>
-                <p className="text-white/80 text-sm leading-relaxed mb-6">Daily posts on Ayurvedic remedies, patient success stories, treatment reels, and wellness tips from Dr. Rachnil Kamavisdar.</p>
+                <h3 className="font-headline text-3xl text-white mb-3">@yourclinic</h3>
+                <p className="text-white/80 text-sm leading-relaxed mb-6">Daily posts on Ayurvedic remedies, patient success stories, treatment reels, and wellness tips from our practitioners.</p>
               </div>
               <div className="flex items-center gap-2 text-white font-label font-bold text-sm uppercase tracking-widest">
                 Follow on Instagram
@@ -145,11 +139,11 @@ export default function AboutPage() {
             <div className="bg-white/10 backdrop-blur-xl rounded-xl p-6 border border-white/20 flex flex-col justify-between">
               <div>
                 <div className="flex items-center gap-3 mb-6">
-                  <div className="w-14 h-14 rounded-full overflow-hidden relative border-2 border-secondary-fixed">
-                    <Image src="/doctor-rachnil.jpg" alt="Dr. Rachnil" fill className="object-cover" />
+                  <div className="w-14 h-14 rounded-full overflow-hidden relative border-2 border-secondary-fixed bg-white/10 flex items-center justify-center">
+                    <span className="material-symbols-outlined text-white/70">person</span>
                   </div>
                   <div>
-                    <p className="text-surface font-bold">Dr. Rachnil Kamavisdar</p>
+                    <p className="text-surface font-bold">Lead Practitioner</p>
                     <p className="text-on-primary-container text-xs">Ayurvedic Practitioner</p>
                   </div>
                 </div>
@@ -171,9 +165,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <a
-                href="https://www.instagram.com/vd.rachnil/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#"
                 className="flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white py-3 rounded-lg transition-colors font-label font-bold text-sm uppercase tracking-widest"
               >
                 View All Content

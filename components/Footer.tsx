@@ -7,17 +7,17 @@ export default function Footer() {
         {/* Brand */}
         <div className="space-y-6">
           <div className="text-lg font-headline text-[#775a19]">
-            Shri Vyankatesha Ayurved Pratishthan
+            Ayurvedic Wellness Clinic
           </div>
           <p className="text-[#fcf9f0]/60 font-body text-sm leading-relaxed mb-2">
             Preserving the sanctity of Ayurveda through clinical excellence and
             ancient lineage.
           </p>
           <p className="text-[#fcf9f0]/40 font-body text-xs leading-relaxed">
-            Gitanjali Housing Society, Manish Nagar, Nagpur, Maharashtra 440037
+            123 Wellness Lane, Nagpur, Maharashtra 440001
           </p>
           <p className="text-[#fcf9f0]/40 font-body text-xs">
-            <a href="tel:08830395840" className="hover:text-[#775a19] transition-colors">08830395840</a>
+            <a href="tel:+919876543210" className="hover:text-[#775a19] transition-colors">+91 98765 43210</a>
           </p>
           <div className="flex gap-4">
             <a
@@ -126,7 +126,7 @@ export default function Footer() {
 
       <div className="border-t border-white/5 py-8 text-center">
         <p className="text-[#fcf9f0]/40 font-label text-[10px] uppercase tracking-[0.2em]">
-          © 2026 Shri Vyankatesha Ayurved Pratishthan. All rights reserved.
+          © 2026 Ayurvedic Wellness Clinic. All rights reserved.
         </p>
       </div>
     </footer>

@@ -25,7 +25,7 @@ export default function Navbar() {
           href="/"
           className="text-lg lg:text-xl font-bold font-headline text-[#283e0d] tracking-tight shrink-0"
         >
-          Shri Vyankatesha Ayurved Pratishthan
+          Ayurvedic Wellness Clinic
         </Link>
 
         {/* Desktop Nav Links */}

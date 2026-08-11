@@ -1,8 +1,8 @@
-# Shri Vyankatesha Ayurved Pratishthan — Clinic Website
+# Ayurvedic Wellness Clinic — Clinic Website
 
 ## Description
 
-The official marketing website for **Shri Vyankatesha Ayurved Pratishthan**, an Ayurvedic clinic. The site presents the clinic's practice, treatments, clinical achievements, and patient testimonials, and gives prospective patients a way to learn about the clinic and get in touch.
+A marketing website template for an Ayurvedic clinic. The site presents the clinic's practice, treatments, clinical achievements, and patient testimonials, and gives prospective patients a way to learn about the clinic and get in touch.
 
 ## Purpose
 

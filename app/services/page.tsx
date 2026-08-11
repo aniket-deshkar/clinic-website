@@ -35,7 +35,7 @@ export default function ServicesPage() {
             Science meets the soul&apos;s <span className="italic font-normal">ancient wisdom.</span>
           </h1>
           <p className="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
-            At Shri Vyankatesha Ayurved Pratishthan, our clinical practice transcends traditional wellness. We curate biological harmony through high-precision Ayurvedic therapies and advanced diagnostics.
+            At Ayurvedic Wellness Clinic, our clinical practice transcends traditional wellness. We curate biological harmony through high-precision Ayurvedic therapies and advanced diagnostics.
           </p>
         </div>
       </section>

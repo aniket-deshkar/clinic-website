@@ -7,22 +7,22 @@ import Link from "next/link";
 const googleReviews = [
   {
     text: "Tremendous knowledgeable doctor and nature of doctor is also very very friendly and helping and calm nature. Specialities in children diseases. Dr is best for child issues treatment like food intolerance, milk intolerance and wheat allergy.",
-    name: "Abhay Namdev Pande",
-    initials: "AP",
+    name: "Patient A",
+    initials: "PA",
     time: "2 days ago",
     bgColor: "bg-primary",
   },
   {
-    text: "The treatment method is very good. Dr. Rachnil Kamavisdar is very sincere and has good knowledge of Ayurvedic treatment. He also guides with diet according to Prakriti.",
-    name: "Anand Nawale",
-    initials: "AN",
+    text: "The treatment method is very good. The doctor is very sincere and has good knowledge of Ayurvedic treatment. He also guides with diet according to Prakriti.",
+    name: "Patient B",
+    initials: "PB",
     time: "4 months ago",
     bgColor: "bg-secondary",
   },
   {
-    text: "One of the appreciable point is that, Dr. Rachnil Kamavisdar takes the time to listen to the patient's concerns and never makes them feel rushed.",
-    name: "Antara Deshkar",
-    initials: "AD",
+    text: "One of the appreciable points is that the doctor takes the time to listen to the patient's concerns and never makes them feel rushed.",
+    name: "Patient C",
+    initials: "PC",
     time: "3 months ago",
     bgColor: "bg-tertiary-container",
   },
@@ -31,7 +31,7 @@ const googleReviews = [
 const slides = [
   {
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCNw4-Gr6vPe_8uR44WAciKsdhm0SjADJbxwunH-YjM8XA90uwTFutC22wanAzJf1htWHFhdZRzp651bC3F3jhsO8M_P5QrtU1YwxEEADkn3ybUgRdip57HaSUoJmWnDhxYO6j4SRO-Nk60h005YtS_aYrJxGfoqKDxAeCqdu-2Nl6dCtcY-oNvtOXRPWMzSFMmsAdCwWU6zszj_39kk7aVVAl0H2P_w_aedrErcC5rPK_kmVxyWWmq5x8AeqKABjVOIN7ifJQM1tft",
-    alt: "Dr. Rachnil in a professional Ayurvedic setting",
+    alt: "Ayurvedic physician in a professional clinical setting",
     type: "hero" as const,
   },
   {
@@ -108,11 +108,11 @@ export default function HomePage() {
                   Ancient <br /> <span className="italic font-normal text-secondary">Wisdom</span> <br /> for Modern Life.
                 </h1>
                 <p className="text-on-surface-variant text-lg max-w-md font-body leading-relaxed">
-                  Under the expert guidance of Dr. Rachnil Kamavisdar, experience the synthesis of Vedic knowledge and clinical precision to restore your natural equilibrium.
+                  Under expert clinical guidance, experience the synthesis of Vedic knowledge and clinical precision to restore your natural equilibrium.
                 </p>
                 <div className="flex flex-wrap gap-4 pt-4">
                   <Link href="/contact" className="bg-[#283e0d] text-white px-8 py-4 rounded-md font-label font-bold uppercase tracking-widest hover:bg-primary-container active:scale-[0.99] transition-all shadow-lg">
-                    Consult Dr. Kamavisdar
+                    Book a Consultation
                   </Link>
                 </div>
               </div>
@@ -314,7 +314,7 @@ export default function HomePage() {
             </div>
             <span className="font-label text-xs font-bold uppercase tracking-[0.4em] text-secondary-fixed mb-4 block">Patient Testimonials</span>
             <h2 className="font-headline text-5xl text-white">What Our Patients Say</h2>
-            <p className="text-white/60 text-sm mt-2">Verified reviews from <a href="https://maps.app.goo.gl/nfR5sUP8iJvBiGrj9" target="_blank" rel="noopener noreferrer" className="text-secondary-fixed hover:underline">Google Maps</a></p>
+            <p className="text-white/60 text-sm mt-2">Verified reviews from <a href="#" target="_blank" rel="noopener noreferrer" className="text-secondary-fixed hover:underline">Google Maps</a></p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {googleReviews.map((t) => (
@@ -349,7 +349,7 @@ export default function HomePage() {
             </div>
             <div className="h-12 w-px bg-white/20 hidden md:block" />
             <a
-              href="https://maps.app.goo.gl/nfR5sUP8iJvBiGrj9"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-secondary-fixed font-label text-sm font-bold uppercase tracking-widest hover:underline"

@@ -20,9 +20,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Shri Vyankatesha Ayurved Pratishthan | Ancient Wisdom for Modern Life",
+  title: "Ayurvedic Wellness Clinic | Ancient Wisdom for Modern Life",
   description:
-    "Experience the synthesis of Vedic knowledge and clinical precision. Shri Vyankatesha Ayurved Pratishthan offers authentic Ayurvedic treatments under expert guidance.",
+    "Experience the synthesis of Vedic knowledge and clinical precision. Authentic Ayurvedic treatments under expert guidance.",
 };
 
 export default function RootLayout({

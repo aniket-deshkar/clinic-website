@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Contact & Location | Shri Vyankatesha Ayurved Pratishthan",
-  description: "Connect with Dr. Rachnil Kamavisdar. Begin your journey toward holistic balance with Ayurvedic treatments in Nagpur.",
+  title: "Contact & Location | Ayurvedic Wellness Clinic",
+  description: "Connect with our team. Begin your journey toward holistic balance with Ayurvedic treatments in Nagpur.",
 };
 
 export default function ContactPage() {
@@ -14,7 +14,7 @@ export default function ContactPage() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="z-10">
             <span className="font-label text-sm uppercase tracking-[0.2rem] text-primary font-bold mb-4 block">Ayurvedic Sanctuary</span>
-            <h1 className="font-headline text-5xl md:text-7xl text-primary leading-tight mb-6">Connect with <br />Dr. Rachnil Kamavisdar</h1>
+            <h1 className="font-headline text-5xl md:text-7xl text-primary leading-tight mb-6">Connect with <br />Our Clinic</h1>
             <p className="text-lg text-on-surface-variant max-w-md leading-relaxed mb-8">
               Begin your journey toward holistic balance. Our doors are open for those seeking the wisdom of traditional Ayurveda tailored for modern life.
             </p>
@@ -26,8 +26,8 @@ export default function ContactPage() {
           <div className="relative">
             <div className="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700">
               <Image
-                src="/doctor-rachnil.jpg"
-                alt="Dr. Rachnil Kamavisdar"
+                src="/clinic-interior.png"
+                alt="Ayurvedic clinic space"
                 fill
                 className="object-cover"
                 priority
@@ -96,7 +96,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-label text-xs uppercase tracking-wider text-on-surface-variant">Phone</p>
-                    <a href="tel:08830395840" className="font-bold hover:text-secondary transition-colors">08830395840</a>
+                    <a href="tel:+919876543210" className="font-bold hover:text-secondary transition-colors">+91 98765 43210</a>
                   </div>
                 </div>
                 <div className="flex items-center space-x-4">
@@ -105,7 +105,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-label text-xs uppercase tracking-wider text-on-surface-variant">Email</p>
-                    <p className="font-bold">dr.rachnil@vyankatesha.com</p>
+                    <p className="font-bold">contact@ayurvedicwellness.com</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-4">
@@ -114,7 +114,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-label text-xs uppercase tracking-wider text-on-surface-variant">WhatsApp</p>
-                    <a href="https://wa.me/918830395840" className="font-bold hover:text-[#25D366] transition-colors">+91 88303 95840</a>
+                    <a href="https://wa.me/919876543210" className="font-bold hover:text-[#25D366] transition-colors">+91 98765 43210</a>
                   </div>
                 </div>
               </div>
@@ -137,7 +137,7 @@ export default function ContactPage() {
               </div>
             </div>
             <h2 className="font-headline text-3xl text-primary mb-2">Google Reviews</h2>
-            <p className="text-on-surface-variant text-sm">Based on 6 reviews on <a href="https://maps.app.goo.gl/nfR5sUP8iJvBiGrj9" target="_blank" rel="noopener noreferrer" className="text-secondary hover:underline">Google Maps</a></p>
+            <p className="text-on-surface-variant text-sm">Based on 6 reviews on <a href="#" className="text-secondary hover:underline">Google Maps</a></p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {/* Review 1 */}
@@ -151,9 +151,9 @@ export default function ContactPage() {
                 &ldquo;Tremendous knowledgeable doctor and nature of doctor is also very very friendly and helping and calm nature. Specialities in children diseases. Dr is best for child issues treatment like food intolerance milk intolerance and wheat allergy.&rdquo;
               </p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm">AP</div>
+                <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm">PA</div>
                 <div>
-                  <p className="font-bold text-sm text-primary">Abhay Namdev Pande</p>
+                  <p className="font-bold text-sm text-primary">Patient A</p>
                   <p className="text-xs text-on-surface-variant">2 days ago</p>
                 </div>
               </div>
@@ -167,12 +167,12 @@ export default function ContactPage() {
                 ))}
               </div>
               <p className="text-on-surface-variant text-sm leading-relaxed mb-6 italic">
-                &ldquo;The treatment method is very good. Dr. Rachnil Kamavisdar is very sincere and has good knowledge of Ayurvedic treatment. He also guides with diet according to Prakriti.&rdquo;
+                &ldquo;The treatment method is very good. The doctor is very sincere and has good knowledge of Ayurvedic treatment. He also guides with diet according to Prakriti.&rdquo;
               </p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white font-bold text-sm">AN</div>
+                <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white font-bold text-sm">PB</div>
                 <div>
-                  <p className="font-bold text-sm text-primary">Anand Nawale</p>
+                  <p className="font-bold text-sm text-primary">Patient B</p>
                   <p className="text-xs text-on-surface-variant">4 months ago</p>
                 </div>
               </div>
@@ -186,12 +186,12 @@ export default function ContactPage() {
                 ))}
               </div>
               <p className="text-on-surface-variant text-sm leading-relaxed mb-6 italic">
-                &ldquo;One of the appreciable point is that, Dr. Rachnil Kamavisdar takes the time to listen to the patient&apos;s concerns and never makes them feel rushed.&rdquo;
+                &ldquo;One of the appreciable points is that the doctor takes the time to listen to the patient&apos;s concerns and never makes them feel rushed.&rdquo;
               </p>
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-bold text-sm">AD</div>
+                <div className="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-bold text-sm">PC</div>
                 <div>
-                  <p className="font-bold text-sm text-primary">Antara Deshkar</p>
+                  <p className="font-bold text-sm text-primary">Patient C</p>
                   <p className="text-xs text-on-surface-variant">3 months ago</p>
                 </div>
               </div>
@@ -199,9 +199,7 @@ export default function ContactPage() {
           </div>
           <div className="text-center mt-10">
             <a
-              href="https://maps.app.goo.gl/nfR5sUP8iJvBiGrj9"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#"
               className="inline-flex items-center gap-2 text-secondary font-label font-bold uppercase tracking-widest text-sm hover:gap-4 transition-all"
             >
               View All Reviews on Google
@@ -217,13 +215,13 @@ export default function ContactPage() {
           <h2 className="font-headline text-4xl text-primary mb-4">Visit Our Sanctuary</h2>
           <p className="text-on-surface-variant flex items-center justify-center space-x-2">
             <span className="material-symbols-outlined text-primary">location_on</span>
-            <span>Gitanjali Housing Society, Manish Nagar, Nagpur - 440037</span>
+            <span>123 Wellness Lane, Nagpur, Maharashtra 440001</span>
           </p>
         </div>
         <div className="relative group">
           <div className="w-full h-[500px] rounded-3xl overflow-hidden shadow-inner bg-surface-container-high relative border border-outline-variant/20">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3746.4369100596214!2d79.05319467489178!3d21.104439185339994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0e5a4b76b1b%3A0x6d7c8e2f12345678!2sShri%20Vyankatesha%20Ayurved%20Pratishthan!5e0!3m2!1sen!2sin!4v1711099200000!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=Nagpur,Maharashtra,India&z=13&output=embed"
               className="absolute inset-0 w-full h-full border-0"
               allowFullScreen
               loading="lazy"
@@ -231,17 +229,15 @@ export default function ContactPage() {
               title="Clinic Location Map"
             />
             <div className="absolute bottom-8 left-8 bg-surface/90 backdrop-blur-md p-6 rounded-2xl shadow-2xl max-w-sm z-20 border border-outline-variant/30">
-              <p className="font-bold text-primary mb-1">Shri Vyankatesha Ayurved Pratishthan</p>
-              <p className="text-sm text-on-surface-variant mb-2">Gitanjali Housing Society, 19, near Beedkar Heart Clinic, Manish Nagar, Nagpur, Maharashtra 440037</p>
+              <p className="font-bold text-primary mb-1">Ayurvedic Wellness Clinic</p>
+              <p className="text-sm text-on-surface-variant mb-2">123 Wellness Lane, Nagpur, Maharashtra 440001</p>
               <p className="text-sm text-on-surface-variant mb-4 flex items-center gap-1">
                 <span className="material-symbols-outlined text-sm">call</span>
-                <a href="tel:08830395840" className="hover:text-secondary transition-colors">08830395840</a>
+                <a href="tel:+919876543210" className="hover:text-secondary transition-colors">+91 98765 43210</a>
               </p>
               <a
                 className="inline-flex items-center text-primary font-bold text-sm hover:underline"
-                href="https://maps.app.goo.gl/nfR5sUP8iJvBiGrj9"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#"
               >
                 Get Directions
                 <span className="material-symbols-outlined text-sm ml-1">arrow_forward</span>
@@ -263,11 +259,11 @@ export default function ContactPage() {
         <div className="relative z-10 max-w-2xl mx-auto">
           <h2 className="font-headline text-4xl md:text-5xl mb-6">Schedule Your Consultation</h2>
           <p className="text-lg opacity-80 mb-10 leading-relaxed">
-            Personalized Ayurvedic healing plans designed by Dr. Rachnil Kamavisdar to restore your natural vitality and peace of mind.
+            Personalized Ayurvedic healing plans designed to restore your natural vitality and peace of mind.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="tel:08830395840" className="px-10 py-5 bg-secondary-container text-on-secondary-container rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-xl">
-              Call Now: 08830395840
+            <a href="tel:+919876543210" className="px-10 py-5 bg-secondary-container text-on-secondary-container rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-xl">
+              Call Now: +91 98765 43210
             </a>
           </div>
         </div>

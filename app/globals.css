@@ -1,26 +1,152 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Primary palette – Deep Forest */
+  --color-primary: #182a0b;
+  --color-primary-container: #2d401f;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #95ac81;
+  --color-primary-fixed: #d2eabc;
+  --color-primary-fixed-dim: #b6cea1;
+  --color-on-primary-fixed: #0e2004;
+  --color-on-primary-fixed-variant: #394c2a;
+  --color-inverse-primary: #b6cea1;
+
+  /* Secondary palette – Burnished Gold */
+  --color-secondary: #775a19;
+  --color-secondary-container: #fed488;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #785a1a;
+  --color-secondary-fixed: #ffdea5;
+  --color-secondary-fixed-dim: #e9c176;
+  --color-on-secondary-fixed: #261900;
+  --color-on-secondary-fixed-variant: #5d4201;
+
+  /* Tertiary palette – Terracotta */
+  --color-tertiary: #302302;
+  --color-tertiary-container: #473914;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #b8a374;
+  --color-tertiary-fixed: #f8e0ad;
+  --color-tertiary-fixed-dim: #dbc493;
+  --color-on-tertiary-fixed: #251a00;
+  --color-on-tertiary-fixed-variant: #54451f;
+
+  /* Surface palette – Warm Parchment */
+  --color-surface: #fcf9f0;
+  --color-surface-dim: #dcdad1;
+  --color-surface-bright: #fcf9f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3eb;
+  --color-surface-container: #f1eee5;
+  --color-surface-container-high: #ebe8df;
+  --color-surface-container-highest: #e5e2da;
+  --color-on-surface: #1c1c17;
+  --color-on-surface-variant: #44483f;
+  --color-surface-variant: #e5e2da;
+  --color-surface-tint: #506440;
+  --color-background: #fcf9f0;
+  --color-on-background: #1c1c17;
+  --color-inverse-surface: #31312b;
+  --color-inverse-on-surface: #f3f1e8;
+
+  /* Error */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* Outline */
+  --color-outline: #75786e;
+  --color-outline-variant: #c4c8bc;
+
+  /* Fonts */
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+::selection {
+  background-color: color-mix(in srgb, var(--color-secondary) 30%, transparent);
+  color: var(--color-primary);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+}
+
+/* Material Symbols */
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  display: inline-block;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* Carousel */
+.carousel-container {
+  overflow: hidden;
+  position: relative;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.carousel-slide {
+  min-width: 100%;
+  flex-shrink: 0;
+}
+
+/* Comparison Slider */
+.comparison-slider {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+.comparison-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.comparison-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  border-right: 2px solid white;
+}
+.comparison-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  cursor: ew-resize;
+  z-index: 10;
+}
+
+/* Jaali pattern */
+.jaali-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%23775a19' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+/* Botanical overlay mask */
+.botanical-overlay {
+  mask-image: linear-gradient(to bottom, black, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, black, transparent);
 }
